@@ -1,0 +1,8 @@
+## Interface: 20504
+## Title: SimpleClassicThreatNameplates-TBC
+## Notes: TBC Anniversary nameplate threat coloring with delta display
+## Author: Rasputinlelz
+## Version: 1.2.6
+## SavedVariablesPerCharacter: SimpleClassicThreatNameplatesConfig
+
+SimpleClassicThreatNameplates-TBC.lua
